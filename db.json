@@ -1,0 +1,39 @@
+{
+  "notes": [
+    {
+      "id": "1",
+      "content": "HTML is easy",
+      "important": true
+    },
+    {
+      "id": "2",
+      "content": "Browser can execute only JavaScript",
+      "important": false
+    },
+    {
+      "id": "3",
+      "content": "GET and POST are the most important methods of HTTP protocol",
+      "important": true
+    },
+    {
+      "content": "React state updates must be immutable",
+      "important": true,
+      "id": "BNDJk-DawKw"
+    },
+    {
+      "content": "JSON Server simulates a REST API for development",
+      "important": false,
+      "id": "QKXrTwnq3uE"
+    },
+    {
+      "content": "Axios returns promises for all HTTP requests",
+      "important": true,
+      "id": "oUgi1ewa8r8"
+    },
+    {
+      "content": "JavaScript arrays can store values of any type",
+      "important": false,
+      "id": "1zfNq4lNArg"
+    }
+  ]
+}
